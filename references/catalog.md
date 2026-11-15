@@ -2,7 +2,7 @@
 
 按作品名查找作者与采用版本，通过“正文”阅读原著，通过“章目”定位章节。
 
-共收录 110 份文献。来源和出版信息见各作品开头。
+共收录 134 份文献。来源和出版信息见各作品开头。
 
 | 作品 | 作者 | 采用版本 | 正文 | 章目 |
 | --- | --- | --- | --- | --- |
@@ -32,6 +32,30 @@
 | 共产主义原理 | 弗里德里希·恩格斯 | 《马克思恩格斯文集》第1卷，人民出版社2009年；MIA电子文字版 | [读取](works/engels/principles-of-communism.md) | [章目](chapters.md#works/engels/principles-of-communism.md) |
 | 卡尔·马克思《政治经济学批判。第一分册》 | 弗里德里希·恩格斯 | 《马克思恩格斯文集》第2卷，人民出版社2009年；MIA中文电子文字版 | [读取](works/engels/review-critique-of-political-economy-1859.md) | [章目](chapters.md#works/engels/review-critique-of-political-economy-1859.md) |
 | 德国的革命和反革命 | 弗里德里希·恩格斯 | 《马克思恩格斯文集》第2卷，人民出版社2009年；MIA中文电子文字版 | [读取](works/engels/revolution-and-counter-revolution-in-germany.md) | [章目](chapters.md#works/engels/revolution-and-counter-revolution-in-germany.md) |
+| 论无产阶级在这次革命中的任务 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第29卷；MIA文字页，具体印次未标 | [读取](works/lenin/april-theses.md) | [章目](chapters.md#works/lenin/april-theses.md) |
+| 宁肯少些，但要好些 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第43卷；MIA文字页，具体印次未标 | [读取](works/lenin/better-fewer-but-better.md) | [章目](chapters.md#works/lenin/better-fewer-but-better.md) |
+| 无产阶级专政时代的经济和政治 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第37卷；MIA文字页，具体印次未标 | [读取](works/lenin/economics-and-politics-of-dictatorship.md) | [章目](chapters.md#works/lenin/economics-and-politics-of-dictatorship.md) |
+| 什么是“人民之友”以及他们如何攻击社会民主党人？ | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第1卷；MIA文字页，具体印次未标 | [读取](works/lenin/friends-of-the-people.md) | [章目](chapters.md#works/lenin/friends-of-the-people.md) |
+| 苏维埃政权的当前任务 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第34卷；MIA文字页，具体印次未标 | [读取](works/lenin/immediate-tasks-of-soviet-government.md) | [章目](chapters.md#works/lenin/immediate-tasks-of-soviet-government.md) |
+| 帝国主义是资本主义的最高阶段 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第27卷；MIA文字页，具体印次未标 | [读取](works/lenin/imperialism-highest-stage.md) | [章目](chapters.md#works/lenin/imperialism-highest-stage.md) |
+| 共产主义运动中的“左派”幼稚病 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第39卷；MIA文字页，具体印次未标 | [读取](works/lenin/left-wing-communism.md) | [章目](chapters.md#works/lenin/left-wing-communism.md) |
+| 马克思主义和修正主义 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第17卷；MIA文字页，具体印次未标 | [读取](works/lenin/marxism-and-revisionism.md) | [章目](chapters.md#works/lenin/marxism-and-revisionism.md) |
+| 唯物主义和经验批判主义 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第18卷；MIA文字页，具体印次未标 | [读取](works/lenin/materialism-and-empirio-criticism.md) | [章目](chapters.md#works/lenin/materialism-and-empirio-criticism.md) |
+| 论战斗唯物主义的意义 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第43卷；MIA文字页，具体印次未标 | [读取](works/lenin/militant-materialism.md) | [章目](chapters.md#works/lenin/militant-materialism.md) |
+| 民族和殖民地问题提纲初稿 | 弗拉基米尔·伊里奇·列宁 | 《列宁选集》第4卷中文译文；MIA文字页，具体版次未标 | [读取](works/lenin/national-and-colonial-questions.md) | [章目](chapters.md#works/lenin/national-and-colonial-questions.md) |
+| 关于民族或“自治化”问题 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第43卷；MIA文字页，具体印次未标 | [读取](works/lenin/nationalities-or-autonomisation.md) | [章目](chapters.md#works/lenin/nationalities-or-autonomisation.md) |
+| 论合作社 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第43卷；MIA文字页，具体印次未标 | [读取](works/lenin/on-cooperation.md) | [章目](chapters.md#works/lenin/on-cooperation.md) |
+| 谈谈辩证法问题 | 弗拉基米尔·伊里奇·列宁 | 西安体育学院书目栏标为人民出版社1995年6月《列宁选集》第2卷；正文篇末注明选自《列宁全集》第2版第55卷第305—311页 | [读取](works/lenin/on-the-question-of-dialectics.md) | [章目](chapters.md#works/lenin/on-the-question-of-dialectics.md) |
+| 进一步，退两步 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第8卷；MIA文字页，具体印次未标 | [读取](works/lenin/one-step-forward-two-steps-back.md) | [章目](chapters.md#works/lenin/one-step-forward-two-steps-back.md) |
+| 论我国革命 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第43卷；MIA文字页，具体印次未标 | [读取](works/lenin/our-revolution.md) | [章目](chapters.md#works/lenin/our-revolution.md) |
+| 无产阶级革命和叛徒考茨基 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第35卷；MIA文字页，具体印次未标 | [读取](works/lenin/proletarian-revolution-and-kautsky.md) | [章目](chapters.md#works/lenin/proletarian-revolution-and-kautsky.md) |
+| 我们怎样改组工农检查院 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第43卷；MIA文字页，具体印次未标 | [读取](works/lenin/reorganise-workers-and-peasants-inspection.md) | [章目](chapters.md#works/lenin/reorganise-workers-and-peasants-inspection.md) |
+| 论民族自决权 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第25卷；MIA文字页，具体印次未标 | [读取](works/lenin/right-of-nations-to-self-determination.md) | [章目](chapters.md#works/lenin/right-of-nations-to-self-determination.md) |
+| 国家与革命 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第31卷；MIA文字页，具体印次未标 | [读取](works/lenin/state-and-revolution.md) | [章目](chapters.md#works/lenin/state-and-revolution.md) |
+| 论粮食税 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第41卷；MIA文字页，具体印次未标 | [读取](works/lenin/tax-in-kind.md) | [章目](chapters.md#works/lenin/tax-in-kind.md) |
+| 马克思主义的三个来源和三个组成部分 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第23卷；MIA文字页，具体印次未标 | [读取](works/lenin/three-sources-of-marxism.md) | [章目](chapters.md#works/lenin/three-sources-of-marxism.md) |
+| 社会民主党在民主革命中的两种策略 | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第11卷；MIA文字页，具体印次未标 | [读取](works/lenin/two-tactics-of-social-democracy.md) | [章目](chapters.md#works/lenin/two-tactics-of-social-democracy.md) |
+| 怎么办？ | 弗拉基米尔·伊里奇·列宁 | 《列宁全集》中文第二版第6卷；MIA文字页，具体印次未标 | [读取](works/lenin/what-is-to-be-done.md) | [章目](chapters.md#works/lenin/what-is-to-be-done.md) |
 | 共产党宣言 | 卡尔·马克思、弗里德里希·恩格斯 | 2009年《马克思恩格斯文集》第2卷中文译本，含1872—1893年各版序言 | [读取](works/marx-engels/03-communist-manifesto.md) | [章目](chapters.md#works/marx-engels/03-communist-manifesto.md) |
 | 关于波兰的演说——1847年11月29日在伦敦纪念1830年波兰起义十七周年的国际大会上 | 卡尔·马克思、弗里德里希·恩格斯 | 《马克思恩格斯文集》第1卷，中共中央马克思恩格斯列宁斯大林著作编译局编译，北京：人民出版社，2009年12月第1版第1次印刷；ISBN 978-7-01-008461-9。MIA中文网页整理本。 | [读取](works/marx-engels/article-04-033.md) | [章目](chapters.md#works/marx-engels/article-04-033.md) |
 | 共产党在德国的要求 | 卡尔·马克思、弗里德里希·恩格斯 | 《马克思恩格斯全集》中文第一版第5卷，人民出版社；MIA电子文字页，具体出版印次未核。 | [读取](works/marx-engels/article-05-001.md) | [章目](chapters.md#works/marx-engels/article-05-001.md) |

@@ -1,4 +1,4 @@
-# 经典马克思主义原著阅读指引
+# 马克思主义原著阅读指引
 
 按用户的问题选择原著，读懂相关论述，再开展解释与讨论。本指引提供阅读问题、定位线索和可选的阅读安排；具体理解由实际读到的原文形成。作品、作者和版本见书目（`references/catalog.md`），长篇中的位置可查章目（`references/chapters.md`）。
 
@@ -8,6 +8,7 @@
 - 哲学：实践与认识、社会历史、人的解放与异化
 - 政治经济学：商品与价值、劳动与工资、资本运动与再生产
 - 科学社会主义与政治问题：纲领、国家、革命、阶级生活、农民与发展道路
+- 列宁相关理论：哲学、帝国主义、政党与国家、民族问题、革命后建设
 - 比较作品与分析新问题
 - 文献阅读说明
 
@@ -15,7 +16,7 @@
 
 ## 按阅读用途选择
 
-当前材料集中于经典马克思主义的选定文献，包括马克思、恩格斯及相关合著。作品按作者保存在`references/works/marx/`、`references/works/engels/`、`references/works/marx-engels/`；主题之间可以交叉引用同一作品。
+当前材料包含经典马克思主义的马恩及合著选文，以及列宁相关理论的选定著作。原著按作者分别保存在 references/works/marx/、references/works/engels/、references/works/marx-engels/ 和 references/works/lenin/；主题与传统可以交叉引用同一作品。以下哲学、政治经济学和科学社会主义入口以马恩作品为主，列宁作品见后文独立部分。
 
 - **入门与主要论述**：可从《关于费尔巴哈的提纲》（`references/works/marx/02-theses-on-feuerbach.md`）、《德意志意识形态》（`references/works/marx-engels/german-ideology.md`）、《资本论》（`references/works/marx/capital-volume-1.md`）、《共产党宣言》（`references/works/marx-engels/03-communist-manifesto.md`）、《反杜林论》（`references/works/engels/anti-duhring.md`）中与问题有关的部分进入。
 - **专题与历史问题**：按问题选择历史分析、调查、演说和理论书信。短篇或书信也可能给出关键论述。
@@ -123,6 +124,55 @@
 《反杜林论》（`references/works/engels/anti-duhring.md`）可从“引论”→“一 概论”、“第三编 社会主义”→“一 历史”“二 理论”进入，再按问题查其他章节。《社会主义从空想到科学的发展》的主体与其中有编选关系，当前包通过已有章节提供这部分阅读入口。
 
 第二编第十章“《批判史》论述”由马克思执笔，恩格斯修改，依据见本书第二版序言；读到该章时可结合这一作者说明。
+
+## 列宁相关理论
+
+按当前疑问选择作品和章节。理解论争时，先读清列宁在回应谁、哪些条件影响判断，再与马恩或列宁其他时期的文字对读。以下是原著入口，不是针对现实问题预写的答案。
+
+### 哲学与方法
+
+- 《什么是“人民之友”以及他们如何攻击社会民主党人？》：references/works/lenin/friends-of-the-people.md
+- 《唯物主义和经验批判主义》：references/works/lenin/materialism-and-empirio-criticism.md
+- 《谈谈辩证法问题》：references/works/lenin/on-the-question-of-dialectics.md
+- 《论战斗唯物主义的意义》：references/works/lenin/militant-materialism.md
+
+### 马克思主义阐释
+
+- 《马克思主义和修正主义》：references/works/lenin/marxism-and-revisionism.md
+- 《马克思主义的三个来源和三个组成部分》：references/works/lenin/three-sources-of-marxism.md
+
+### 资本主义与帝国主义
+
+- 《帝国主义是资本主义的最高阶段》：references/works/lenin/imperialism-highest-stage.md
+
+### 政党与革命策略
+
+- 《怎么办？》：references/works/lenin/what-is-to-be-done.md
+- 《进一步，退两步》：references/works/lenin/one-step-forward-two-steps-back.md
+- 《社会民主党在民主革命中的两种策略》：references/works/lenin/two-tactics-of-social-democracy.md
+- 《共产主义运动中的“左派”幼稚病》：references/works/lenin/left-wing-communism.md
+
+### 国家与民主
+
+- 《论无产阶级在这次革命中的任务》：references/works/lenin/april-theses.md
+- 《国家与革命》：references/works/lenin/state-and-revolution.md
+- 《无产阶级革命和叛徒考茨基》：references/works/lenin/proletarian-revolution-and-kautsky.md
+
+### 民族与殖民地
+
+- 《论民族自决权》：references/works/lenin/right-of-nations-to-self-determination.md
+- 《民族和殖民地问题提纲初稿》：references/works/lenin/national-and-colonial-questions.md
+- 《关于民族或“自治化”问题》：references/works/lenin/nationalities-or-autonomisation.md
+
+### 革命后的过渡与建设
+
+- 《苏维埃政权的当前任务》：references/works/lenin/immediate-tasks-of-soviet-government.md
+- 《无产阶级专政时代的经济和政治》：references/works/lenin/economics-and-politics-of-dictatorship.md
+- 《论粮食税》：references/works/lenin/tax-in-kind.md
+- 《论合作社》：references/works/lenin/on-cooperation.md
+- 《论我国革命》：references/works/lenin/our-revolution.md
+- 《我们怎样改组工农检查院》：references/works/lenin/reorganise-workers-and-peasants-inspection.md
+- 《宁肯少些，但要好些》：references/works/lenin/better-fewer-but-better.md
 
 ## 比较作品与分析新问题
 

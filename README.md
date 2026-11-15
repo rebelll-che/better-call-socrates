@@ -2,7 +2,7 @@
 
 <p align="center"><strong>读原著，理解思想，与现实对话。</strong></p>
 
-<p align="center">110 份文献 · 哲学 · 政治经济学 · 科学社会主义</p>
+<p align="center">134 份文献 · 哲学 · 政治经济学 · 科学社会主义</p>
 
 <p align="center">
   <a href="#从现实问题开始">从现实问题开始</a> ·
@@ -20,7 +20,7 @@
 
 ## 这个 Skill 能做什么
 
-Marxism Skill 为 Agent 提供马克思、恩格斯原著，以及阅读、理解和讨论这些原著的方法。围绕你的问题，Agent 使用自己的文件搜索与阅读工具查读材料，从具体论述中梳理概念、前提和理由，逐步建立对经典马克思主义思想体系的理解。
+Marxism Skill 为 Agent 提供马克思、恩格斯、列宁原著，以及阅读、理解和讨论这些原著的方法。围绕你的问题，Agent 使用自己的文件搜索与阅读工具查读材料，从具体论述中梳理概念、前提和理由，逐步理解马克思主义内部的理论联系、发展与分歧。
 
 - **回到原著。** 从作品的实际文本中查找相关段落，连同上下文阅读，回答中给出作品与章节出处。
 - **把思想联系起来。** 追踪概念在不同著作中的用法，比较各篇讨论的问题和论证，理解观点之间怎样建立联系。
@@ -286,7 +286,7 @@ Skill 使用宿主 Agent 自己的文件搜索和阅读能力；无需运行维�
 
 ## 原著与阅读指引
 
-当前收录 **110 份文献**，包括马克思、恩格斯及相关合著中的著作、文章、理论书信、现存稿本与作者研究提纲。以中文译本为主，部分采用德文原文；作者、版本、出版社及已有章节、页码信息保留在作品中。
+当前收录 **134 份文献**，包括马克思、恩格斯及相关合著中的著作、文章、理论书信、现存稿本与作者研究提纲。以中文译本为主，部分采用德文原文；作者、版本、出版社及已有章节、页码信息保留在作品中。
 
 | 领域 | 阅读方向 |
 | --- | --- |
@@ -299,7 +299,8 @@ Skill 使用宿主 Agent 自己的文件搜索和阅读能力；无需运行维�
 | 文件 | 用途 |
 | --- | --- |
 | [SKILL.md](SKILL.md) | Agent 的阅读、论证与交流方法 |
-| [references/expression-guide.md](references/expression-guide.md) | 回答的语气、措辞、组织方式与原著行文参考 |
+| [references/overview.md](references/overview.md) | 思想体系简介、内部传统与原著入口，以及本体系的行文参考 |
+| [references/expression-guide.md](references/expression-guide.md) | 共用的回答组织、语气、措辞与版式方法 |
 | [references/reading-guide.md](references/reading-guide.md) | 按主题选择作品、找到阅读入口和对读位置 |
 | [references/catalog.md](references/catalog.md) | 查找作品、作者、采用版本与原文文件 |
 | [references/chapters.md](references/chapters.md) | 定位作品内部的章节与文件行号范围 |
