@@ -270,7 +270,7 @@ Marxism Skill 为 Agent 提供马克思、恩格斯、列宁原著，以及阅�
 
 ## 如何使用
 
-**1. 安装整个 Skill。** 下载或克隆本仓库，将整个 `marxism-skill/` 目录放入所用 Agent 的 Skill 目录；也可以使用该 Agent 提供的仓库安装方式。入口是根目录的 [SKILL.md](SKILL.md)，`references/` 随目录一起保留。
+**1. 安装正式 Skill。** 下载或克隆本仓库，将仓库内的 `marxism-skill/` 子目录放入所用 Agent 的 Skill 目录；使用仓库安装工具时，选择这个子路径。子目录包含 SKILL.md 和 references/，两者一起保留。
 
 **2. 带着问题开始。** 安装后，可以这样发起对话：
 
@@ -286,25 +286,38 @@ Skill 使用宿主 Agent 自己的文件搜索和阅读能力；无需运行维�
 
 ## 原著与阅读指引
 
-当前收录 **134 份文献**，包括马克思、恩格斯及相关合著中的著作、文章、理论书信、现存稿本与作者研究提纲。以中文译本为主，部分采用德文原文；作者、版本、出版社及已有章节、页码信息保留在作品中。
+当前收录 **134 份文献**，其中马克思、恩格斯及相关合著选文 110 份，列宁著作 24 份。材料包括著作、文章、理论书信、现存稿本与作者研究提纲，以中文译本为主，部分采用德文原文。作者、版本、出版社及已有章节、页码信息保留在作品中。
+
+### 思想史脉络
+
+现有选文涵盖马克思主义的形成，以及列宁在俄国革命和建设中对它的发展。这里参照《马克思恩格斯文集》和《列宁专题文集》的编选思路介绍收录范围。 [中国社会科学网《马克思主义经典著作编译事业的百年历程》](https://www.cssn.cn/skgz/202209/t20220916_5515423.shtml)
+
+- **经典马克思主义（马克思、恩格斯）**。从《德意志意识形态》《资本论》《共产党宣言》《反杜林论》等作品，可以读到唯物史观、资本主义生产关系批判和科学社会主义的形成。
+- **列宁对马克思主义的发展**。从《唯物主义和经验批判主义》《帝国主义是资本主义的最高阶段》《国家与革命》《论粮食税》等作品，可以读到列宁对认识论、帝国主义、国家与革命及革命后经济政策的论述。 [列宁专题阅读入口](marxism-skill/references/reading-guide.md#列宁相关理论)
+
+### 涵盖的理论领域
+
+以下阅读方向沿用列宁概括的三个组成部分。国内马克思主义理论研究也常用这一框架梳理基本原理。同一部作品可以从多个领域查读。 [《马克思主义的三个来源和三个组成部分》](marxism-skill/references/works/lenin/three-sources-of-marxism.md) · [中国社会科学网《构建马克思主义理论学科自主知识体系的成就与方向》](https://www.cssn.cn/skgz/bwyc/202605/t20260512_5988664.shtml)
 
 | 领域 | 阅读方向 |
 | --- | --- |
-| 哲学 | 实践与认识、社会历史、人的解放与异化、自然科学与辩证法 |
-| 政治经济学 | 商品与价值、劳动与工资、资本与剩余价值、积累与再生产 |
-| 科学社会主义 | 阶级与社会变革、国家与革命、劳动组织、发展道路 |
+| 马克思主义哲学 | 实践与认识、唯物史观、人的解放与异化、自然科学与辩证法 |
+| 马克思主义政治经济学 | 商品与价值、劳动与工资、剩余价值、资本积累与再生产、垄断与帝国主义 |
+| 科学社会主义 | 阶级与社会变革、国家与革命、政党与组织、民族与殖民地问题、向社会主义过渡 |
 
-同一作品按作者保存一份，通过阅读指引关联到不同主题。可以从主题找到原著，也可以从已知作品直接查读。
+### 查找原著
+
+按问题查阅读指引，按作品名查书目和章目。
 
 | 文件 | 用途 |
 | --- | --- |
-| [SKILL.md](SKILL.md) | Agent 的阅读、论证与交流方法 |
-| [references/overview.md](references/overview.md) | 思想体系简介、内部传统与原著入口，以及本体系的行文参考 |
-| [references/expression-guide.md](references/expression-guide.md) | 共用的回答组织、语气、措辞与版式方法 |
-| [references/reading-guide.md](references/reading-guide.md) | 按主题选择作品、找到阅读入口和对读位置 |
-| [references/catalog.md](references/catalog.md) | 查找作品、作者、采用版本与原文文件 |
-| [references/chapters.md](references/chapters.md) | 定位作品内部的章节与文件行号范围 |
-| [references/works/](references/works/) | 实际查读的原著文本，按作者组织 |
+| [SKILL.md](marxism-skill/SKILL.md) | Agent 的阅读、论证与交流方法 |
+| [references/overview.md](marxism-skill/references/overview.md) | 思想体系简介、内部传统与原著入口，以及本体系的行文参考 |
+| [references/expression-guide.md](marxism-skill/references/expression-guide.md) | 共用的回答组织、语气、措辞与版式方法 |
+| [references/reading-guide.md](marxism-skill/references/reading-guide.md) | 按主题选择作品、找到阅读入口和对读位置 |
+| [references/catalog.md](marxism-skill/references/catalog.md) | 查找作品、作者、采用版本与原文文件 |
+| [references/chapters.md](marxism-skill/references/chapters.md) | 定位作品内部的章节与文件行号范围 |
+| [references/works/](marxism-skill/references/works/) | 实际查读的原著文本，按作者组织 |
 
 ## 材料来源与许可
 
