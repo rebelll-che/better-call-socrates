@@ -1,44 +1,44 @@
-# Marxism Skill 仓库维护规则
+# Prism of Thought 仓库维护规则
 
-本文件用于开发和维护本仓库；使用Skill阅读原著、分析问题或回答用户时，按`marxism-skill/SKILL.md`执行。
+本文件管理本仓库的开发、思想 Wiki 词条编译、质量校验与发布；日常使用本 Skill 与用户对话时，按 `prism-of-thought/SKILL.md` 执行。
 
-## 1. 内容与文件
+## 1. 目录职责
 
-维护选定原著和对外Skill。当前工作看`maintenance/README.md`开头，历史收集记录只在追溯时阅读。原著唯一来源是`marxism-skill/references/works/<作者>/`，主题和思想体系通过导读引用，不复制正文。范围为马恩及合著的思想性文本，以及已批准且来源合格的列宁作品；新增人物、派别或改变选材原则先讨论。
+| 路径 | 职责 | 是否入 Git |
+| --- | --- | --- |
+| `prism-of-thought/` | 正式可安装的 Skill 目录（含 `SKILL.md`、`references/expression-guide.md` 与 `references/wiki/`） | 是 |
+| `maintenance/` | 词条模板、自动索引生成脚本、校验脚本与单元测试 | 是 |
+| `collection/` | 本地临时抓取或归档的参考资料（不随 Skill 分发） | 否（`.gitignore` 排除） |
 
-- 根README.md面向使用者，本文件管理开发与维护。
-- `marxism-skill/`是正式Skill：SKILL.md说明阅读与交流方法，references/保存原著和指引；只安装这个子目录。
-- `maintenance/`保存维护源码、测试、依赖和当前进度，可随Git提交。
-- `collection/`保存下载原件、候选和历史检查资料，由.gitignore排除；历史清单不决定活动范围。
+用户的私密长期记忆保存在用户本机 `~/.prism-of-thought/memory/`，**绝不写入本仓库**。
 
-## 2. 材料收集与转换
+## 2. 思想 Wiki 目录规范
 
-先确认拿到可靠全文，再确认转换没有损坏它。采用下面的简单检查，不默认逐字校勘或重查整库：
+保持极简两层结构，不新增无必要的中间目录：
+- `prism-of-thought/references/wiki/index.md`：总地图，由 `maintenance/tools/build_index.py` 自动生成，不手改。
+- `prism-of-thought/references/wiki/systems/<system>/overview.md`：体系总览（含 YAML 元数据 `id / name / summary / best_for`）。
+- `prism-of-thought/references/wiki/systems/<system>/concepts/<concept>.md`：核心词条（按 `maintenance/templates/concept-template.md` 编写，单篇建议 1500～3500 字，以“能独立拆解一类现实问题的完整思考单元”为粒度）。
 
-1. **选版本并查重。** 明确需要的正文、序跋和附录，优先可靠、常用、版本信息清楚的完整文字源，避免OCR。一个作品保留一份主用文本；同篇不同镜像和译本不重复收录，实质不同的草稿、修订和文书仍区分。
-2. **检查来源。** 来源可为网页或下载文件。浏览目录、章节、首尾和少量正文，排除试读、明显缺章、乱码或大面积错乱。权威、广泛使用的可靠来源通过简单检查即可；发现具体疑点再定向核对，不要求每篇另找两套全文。
-3. **转换为Markdown。** 保留正文、标题、自然段、注释及落点、必要图表/公式和对应位置，去掉导航等无关内容。对照原件看首尾与少量重点位置，检查截断、错序、漏段或乱码；不逐项追究不影响理解的标点和样式。
-4. **留下必要记录。** 保存原件、地址与已有标题、作者、版本、出版社和章节/页码；合著、编者补充、作者评论和他人引文按原文区分。未知信息不猜。有依据才校正原件错误，并简记原文、改文和理由。
+## 3. 词条编译与真实性把关
 
-在现有清单里按批记录来源、选用理由、检查结果和未解决问题，不逐篇写长报告。已检查通过的材料直接复用；“已下载、来源合格、转换合格、应用已使用”分别说明，不能互相代替。普通材料检查由执行Agent完成，明显异常才追加复核。
+1. **基于权威公开网页原文编译，禁止凭空默写**：写新词条前必须先抓取并阅读目标权威网页原文，再按模板提炼，确保词条里的超链接直达实际依据的原文页面。
+2. **原话逐字核对**：词条第三节中放进中文双引号（`“...”`）的每段原话，必须能被 `validate_wiki.py --check-urls` 在对应 `公开原文链接` 网页正文中**逐字命中**；严禁改写润色后冒充原话。
+3. **白名单权威链接**：优先链接至稳定公开权威站点（如中文马克思主义文库 `marxists.org/chinese`、维基文库 `wikisource.org`、斯坦福哲学百科 `plato.stanford.edu`、古登堡计划 `gutenberg.org` 等）；有版权无公开全文的著作如实标注书名、章节与权威百科链接，不冒充完整全文。
+4. **独立抽查与边界诚实**：写清作者早晚期思想演变与适用局限，不把鸡汤塞进思想家嘴里。
 
-## 3. 更新与检查
+## 4. 构建、校验与测试命令
 
-原著、表达指南和体系导览只在本仓库维护。修改后在仓库根目录运行：
+修改 `systems/` 下任意内容后，在仓库根目录运行：
 
-```text
-python -X utf8 maintenance/tools/build_skill.py
-python -X utf8 maintenance/tools/build_skill.py --check
+```powershell
+python -X utf8 maintenance/tools/build_index.py
+python -X utf8 maintenance/tools/validate_wiki.py --check-urls
+python -X utf8 -m pytest maintenance/tests -q -p no:qt --basetemp=.pytest-tmp
 ```
 
-工具按最终原著行号更新catalog/chapters，不手改生成目录。工具依赖见`maintenance/pyproject.toml`。工具默认读取正式子目录，导航目录由工具生成；原件、候选和本地检查产物留在被忽略的collection目录。
+仅需离线快速检查结构、索引与内部互链时，可运行 `python -X utf8 maintenance/tools/validate_wiki.py`。
 
-必要原件和附件先检查用途再整理；已替代且无引用的文件及时清理。历史原件和检查记录在`collection/`中查找。需要同步Mind Spark时，按外层AGENTS的跨仓约定处理；应用的导入、构建和验收由应用项目负责。
+## 5. Git 与历史归档
 
-## 4. 检查、提交与发布
-
-明确小修直接改并针对性检查；重要内容或维护方式变化先说明目的和验证，独立复核、用户批准后实施。修改后核对选定范围、生成导航、原文行号和有效链接，复用已有检查；新增收费评测先说明案例和预算。
-
-提交按有意义的整批成果组织，保留feat/fix/refactor/docs/chore等前缀，说明和正文用中文，一句话概括一个改动点。用户批准修改或测试不等于允许commit/push，提交和推送都按明确授权执行。
-
-main保存可用的完整Skill，Git保存历史。发布前核对远端、分支和实际文件；正式Skill目录不含维护文件；仓库内的维护源码和测试可提交，collection、缓存、密钥和个人会话不上传，已被批准引用的提交不重写。
+- 原 134 篇马克思主义原著基线固定在 Git 标签 `v1.0.0-marxism-corpus`（提交 `b747c8e`），不可删除或覆盖该标签。
+- 提交遵循 `<type>(<scope>): 中文说明` 格式；修改或测试不自动等于提交/推送授权，按用户明确授权执行。
