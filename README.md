@@ -1,8 +1,8 @@
 <div align="center">
 
-# Prism of Thought
+# Better Call Socrates
 
-**像棱镜拆解白光一样，借人类经典思想看清现实困惑。**
+**遇事不决，呼叫苏格拉底——借多流派人类经典思想看清现实困惑。**
 
 面向日常思考与自我解惑的开源 AI Agent Skill
 
@@ -10,13 +10,13 @@
 
 ---
 
-## 为什么做 Prism of Thought
+## 为什么做 Better Call Socrates
 
 工作越忙越空虚、努力和回报严重失衡、反复内耗拿不定主意、被外界评价和焦虑推着走——遇到这些卡在心里的事，直接问普通 AI，往往只能换来一通“调整心态、列个清单、多沟通”的正确废话，甚至张口就编一段似是而非的名人名言。
 
 反过来，经典哲学与思想著作里其实早把许多现代人的困境讲透了，只是原著篇幅厚重、门槛太高，很少有人有精力在焦虑当下从头去翻。
 
-**Prism of Thought** 想做的事情很简单：把这些经过时间检验的思想拉回普通人的日常。你不需要有哲学或经济学基础，也不用先想清楚该问哪个学派——直接把困扰你的具体处境说出来，它会帮你拨开表层情绪，看清问题背后的真实原因。
+**Better Call Socrates** 把这些经过时间检验的思想拉回普通人的日常。你不需要有哲学或经济学基础，也不用先想清楚该问哪个学派——直接把困扰你的具体处境说出来，它会帮你拨开表层情绪，看清问题背后的真实原因。
 
 ## 它能给你什么帮助
 
@@ -58,5 +58,5 @@
 
 支持 Antigravity、Claude Code、Codex 等兼容 Skill 规范的 AI Agent：
 
-1. 将本仓库中的 `prism-of-thought/` 目录放到你的 Agent 的 `skills/` 目录（例如 `~/.gemini/config/skills/prism-of-thought/` 或 `.agents/skills/prism-of-thought/`）。
+1. 将本仓库中的 `better-call-socrates/` 目录放到你的 Agent 的 `skills/` 目录（例如 `~/.gemini/config/skills/better-call-socrates/` 或 `.agents/skills/better-call-socrates/`）。
 2. 像平时聊天一样，直接把你的困惑抛给 AI 即可开始对话。

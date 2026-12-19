@@ -14,7 +14,7 @@ from validate_wiki import validate_wiki  # noqa: E402
 
 
 def _make_sample_repo(tmp_path: pathlib.Path, *, quote: str = "劳动创造了人本身。", related: str = "[]") -> pathlib.Path:
-    wiki = tmp_path / "prism-of-thought" / "references" / "wiki"
+    wiki = tmp_path / "better-call-socrates" / "references" / "wiki"
     sys_dir = wiki / "systems" / "demo"
     concepts = sys_dir / "concepts"
     concepts.mkdir(parents=True)

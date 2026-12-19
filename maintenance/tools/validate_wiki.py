@@ -1,4 +1,4 @@
-"""Validate Prism of Thought Wiki structure, cross-links, live URL reachability, and verbatim web quotes."""
+"""Validate Better Call Socrates Wiki structure, cross-links, live URL reachability, and verbatim web quotes."""
 
 from __future__ import annotations
 
@@ -48,7 +48,7 @@ def fetch_web_plain_text(url: str, timeout: float = 20.0, retries: int = 3) -> t
     last_err = "unreachable"
     raw = b""
     for attempt in range(retries):
-        req = urllib.request.Request(url, headers={"User-Agent": "PrismOfThoughtWikiValidator/1.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "BetterCallSocratesWikiValidator/1.0"})
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 code = getattr(resp, "status", 200)
@@ -85,7 +85,7 @@ def validate_wiki(
     check_index: bool = True,
     url_fetcher: Callable[[str], tuple[bool, str]] = fetch_web_plain_text,
 ) -> ValidationResult:
-    wiki_root = repo_root / "prism-of-thought" / "references" / "wiki"
+    wiki_root = repo_root / "better-call-socrates" / "references" / "wiki"
     systems_dir = wiki_root / "systems"
     index_path = wiki_root / "index.md"
     result = ValidationResult(errors=[], warnings=[])
@@ -235,7 +235,7 @@ def validate_wiki(
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Validate Prism of Thought Wiki")
+    parser = argparse.ArgumentParser(description="Validate Better Call Socrates Wiki")
     parser.add_argument("--check-urls", action="store_true", help="Fetch live URLs and verify quotes verbatim")
     parser.add_argument("--no-index-check", action="store_true", help="Skip index.md freshness check")
     args = parser.parse_args(argv)

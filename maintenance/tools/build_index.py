@@ -1,4 +1,4 @@
-"""Automatically generate and check prism-of-thought/references/wiki/index.md."""
+"""Automatically generate and check better-call-socrates/references/wiki/index.md."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ import sys
 from typing import Any
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[2]
-WIKI_ROOT = REPO_ROOT / "prism-of-thought" / "references" / "wiki"
+WIKI_ROOT = REPO_ROOT / "better-call-socrates" / "references" / "wiki"
 SYSTEMS_DIR = WIKI_ROOT / "systems"
 INDEX_PATH = WIKI_ROOT / "index.md"
 
