@@ -8,10 +8,24 @@
 
 | 体系 | 一句话定位 | 擅长拆解的现实问题 | 总览路径 |
 | --- | --- | --- | --- |
+| **现代批判理论与社会解剖** (`critical-theory`) | 剖析发达商业与消费社会里最隐蔽的温和控制——虚假需求、文化工业麻醉、占有型生存与单向度顺从，唤醒“不服从”与想象另一种生活的勇气。 | 越买越空虚、靠消费和头衔确认自我价值、陷入“占有更多才算成功”的消费主义焦虑；下班累到只剩刷短视频和无脑娱乐，明明想休息却越刷越空虚、丧失独立思考力；觉得主流话术把一切都说得头头是道，连吐槽和反抗都被收编、难以想象另一种活法；面对权威与群体规训不敢说“不”，纠结顺从换安全感还是守住独立良知 | `systems/critical-theory/overview.md` |
 | **存在主义** (`existentialism`) | 从个体当下的真实处境、自由选择与自我责任出发，击穿“身不由己”的自欺借口，帮助人在没有现成标准答案的世界里主动创造意义与行动。 | 意义感缺失、按部就班却觉得自己没真正活过；面对重大人生岔路口害怕选择、反复推迟决定；习惯拿“性格如此”“大环境逼的”“没办法”当借口逃避改变，或在旧价值观崩塌后陷入虚无摆烂 | `systems/existentialism/overview.md` |
-| **马克思主义** (`marxism`) | 从现实物质条件、社会关系与历史演变出发，剖析个体困境背后的客观规律、经济结构与制度边界。 | 工作倦怠、加班内卷、努力与回报失衡、裁员焦虑等职场与经济困境；消费主义空虚、社会评价绑架、阶层压力与规则公平感困惑；认清客观现实与主观愿望的边界、打破空想完美主义或宿命摆烂 | `systems/marxism/overview.md` |
-| **斯多葛学派** (`stoicism`) | 通过划清“可控与不可控”的边界、审查情绪背后的判断并专注当下德性与行动，在外部无常中守住内心稳态与自主权。 | 焦虑失控、反复为不可控结果或他人评价内耗；遭遇裁员、失恋、病痛、不公或突发变故时情绪崩盘；拖延虚度、害怕失去体面生活、容易被激怒或被消费虚荣牵着走 | `systems/stoicism/overview.md` |
+| **鲁迅与本土现实批判** (`lu-xun`) | 以“睁了眼看”的冷峻清醒撕开“瞒和骗”、精神胜利法、看客冷漠与奴隶循环，同时直面觉醒后的现实出路与经济自立，呼唤寻朋友联合前行。 | 明明吃了亏受了压迫却习惯自我催眠、靠比惨或精神胜利法强撑顺从；被满嘴体面道德、潜规则或“一直都是这样”的惯性压得喘不过气；感到周围人冷漠孤立、彼此围观消耗，对现实生出强烈无力感或犬儒冷气；醒悟之后陷入“辞职/跳出旧轨道后到底怎么活”的经济焦虑与寻路迷茫 | `systems/lu-xun/overview.md` |
+| **马克思主义** (`marxism`) | 从现实物质条件、社会关系与历史演变出发，剖析个体困境背后的客观规律、经济结构、意识形态机制与实践出路。 | 工作倦怠、加班内卷、努力与回报失衡、裁员焦虑等职场与经济困境；消费主义空虚、社会评价绑架、文化规训、把人造规则误当自然必然的顺从困惑；认清客观现实与主观愿望的边界、在复杂僵局中抓主要矛盾并借实践摸索出路 | `systems/marxism/overview.md` |
 | **古希腊德性伦理** (`virtue-ethics`) | 以苏格拉底的清醒追问破除盲目预设，以亚里士多德的习惯养成、中道分寸、实践智慧与真挚友谊回答“人到底该怎么过一种蓬勃的好生活”。 | 被“成功/体面”等含糊的社会标准牵着走、从未停下审视自己真正想要什么；道理都懂却管不住自己、好习惯坚持不下去、在极端摇摆中拿捏不好分寸；面临灰色复杂现实抉择缺乏判断抓手，或分不清人际与友情里的利害与真心 | `systems/virtue-ethics/overview.md` |
+
+## 现代批判理论与社会解剖（`critical-theory`）
+
+- 体系总览：`systems/critical-theory/overview.md`
+
+| 词条 | ID | 常见问法关键词 | 路径 |
+| --- | --- | --- | --- |
+| 不服从的勇气与自主人格 | `critical-theory/courage-of-disobedience` | 为什么不敢对权威和规则说不 / 服从是美德还是顺从陷阱 / 弗洛姆论不服从 / 顺从换安全感的代价 / 怎么区分真正的反抗和单纯叛逆 | `systems/critical-theory/concepts/不服从的勇气与自主人格.md` |
+| 大拒绝：守住想象另一种生活的火种 | `critical-theory/the-great-refusal` | 看不清另一条路怎么办 / 觉得现实铁板一块无力改变 / 大拒绝是什么意思 / 为什么拒绝认同本身就有意义 / 保留批判与想象力 | `systems/critical-theory/concepts/大拒绝：守住想象另一种生活的火种.md` |
+| 文化工业与娱乐止痛麻醉 | `critical-theory/culture-industry-and-amusement` | 为什么下班只剩刷短视频的力气 / 刷完娱乐内容反而更空虚 / 文化工业是什么意思 / 娱乐至死与精神麻醉 / 算法喂养与独立思考退化 | `systems/critical-theory/concepts/文化工业与娱乐止痛麻醉.md` |
+| 虚假需求与单向度驯化 | `critical-theory/false-needs-and-one-dimensional-man` | 为什么有这么多商品选择还是觉得不自由 / 消费主义制造的虚假需求 / 单向度的人 / 为什么越买越离不开现在的工作 / 舒适的不自由 | `systems/critical-theory/concepts/虚假需求与单向度驯化.md` |
+| 言论封闭与幸福意识的顺从 | `critical-theory/closed-discourse-and-happy-consciousness` | 为什么宣传总能把不合理说成合理 / 职场黑话与合理化话术 / 幸福意识 / 为什么质疑现状总显得不合群 / 单向度语言 | `systems/critical-theory/concepts/言论封闭与幸福意识的顺从.md` |
+| 重占有还是重生存：消费主义的空洞 | `critical-theory/having-versus-being` | 为什么买了很多东西还是觉得空虚 / 占有还是生存 / 弗洛姆异化观 / 怕失去物质地位怎么办 / 消费为什么停不下来 | `systems/critical-theory/concepts/重占有还是重生存：消费主义的空洞.md` |
 
 ## 存在主义（`existentialism`）
 
@@ -27,8 +41,21 @@
 | 永恒轮回与热爱命运 | `existentialism/eternal-recurrence-and-amor-fati` | 怎么检验我现在的生活值不值得过 / 遭遇痛苦和挫折怎么熬过去 / 知道为什么而活就能忍受任何生活 / 热爱命运 / 杀不死我的让我更强大 | `systems/existentialism/concepts/永恒轮回与热爱命运.md` |
 | 焦虑无依与选择的重量 | `existentialism/anguish-and-abandonment` | 做重大决定前极度焦虑怎么办 / 害怕选错人生岔路口 / 没人能替我做决定好无助 / 自由带来的眩晕感 / 选择恐惧症 | `systems/existentialism/concepts/焦虑无依与选择的重量.md` |
 | 精神三变：骆驼、狮子与婴儿 | `existentialism/three-metamorphoses` | 摆脱社会规训和父母期待 / 叛逆之后不知道要什么怎么办 / 怎么建立自己的价值观 / 骆驼狮子婴儿 / 从听话到独立创造 | `systems/existentialism/concepts/精神三变：骆驼、狮子与婴儿.md` |
-| 自欺与逃避自由 | `existentialism/bad-faith` | 自我欺骗 / 总是找借口说我没办法 / 拿性格原生家庭和大环境当挡箭牌 / 明明能改却装作身不由己 / 严肃之人与盲从角色 | `systems/existentialism/concepts/自欺与逃避自由.md` |
+| 自欺与逃避自由 | `existentialism/bad-faith` | 自我欺骗 / 总是找借口说我没办法 / 拿性格原生家庭和大环境当挡箭牌 / 明明能改却装作身不由己 / 盲从角色与决定论借口 | `systems/existentialism/concepts/自欺与逃避自由.md` |
 | 行动定义你是谁 | `existentialism/you-are-your-actions` | 怀才不遇觉得自己本来可以 / 想得很多做得很少 / 凭什么定义我是一个怎样的人 / 梦想和现实行动脱节 / 人是行动的总和 | `systems/existentialism/concepts/行动定义你是谁.md` |
+
+## 鲁迅与本土现实批判（`lu-xun`）
+
+- 体系总览：`systems/lu-xun/overview.md`
+
+| 词条 | ID | 常见问法关键词 | 路径 |
+| --- | --- | --- | --- |
+| “吃人”的体面话术与奴隶循环 | `lu-xun/cannibalistic-morality-and-servitude` | 仁义道德背后吃人 / 为什么明明压迫人却说得冠冕堂皇 / 做稳了奴隶的时代 / 顺从的历史惯性 / 狂人日记与灯下漫笔 | `systems/lu-xun/concepts/“吃人”的体面话术与奴隶循环.md` |
+| 不盼导师救世主：寻朋友、联合前行 | `lu-xun/no-savior-find-companions` | 找不到人生导师怎么办 / 一个人太孤单无力怎么办 / 有一分热发一分光 / 摆脱冷气 / 鲁迅导师与随感录四十一 | `systems/lu-xun/concepts/不盼导师救世主：寻朋友、联合前行.md` |
+| 娜拉走后怎样：觉醒不能离开现实经济出路 | `lu-xun/after-nora-leaves` | 娜拉走后怎样 / 觉醒了但没钱怎么办 / 辞职跳出旧轨道后怎么活 / 梦醒了无路可以走 / 自由与经济权的关系 | `systems/lu-xun/concepts/娜拉走后怎样：觉醒不能离开现实经济出路.md` |
+| 看客心态与原子化冷漠 | `lu-xun/onlooker-apathy-and-atomization` | 看客心态 / 为什么大家都那么冷漠只顾围观 / 吃人血馒头 / 原子化社会与互不信任 / 鲁迅药与呐喊自序 | `systems/lu-xun/concepts/看客心态与原子化冷漠.md` |
+| 铁屋子之问与路上行者 | `lu-xun/iron-house-and-making-a-road` | 铁屋子要不要叫醒沉睡的人 / 清醒了反而更痛苦怎么办 / 地上本没有路走的人多了也便成了路 / 看不到希望还要不要坚持 / 呐喊自序与故乡 | `systems/lu-xun/concepts/铁屋子之问与路上行者.md` |
+| 阿Q精神胜利法：屈辱如何变成顺从 | `lu-xun/ah-q-spiritual-victory` | 阿Q精神胜利法 / 吃了亏还要安慰自己赢了 / 瞒和骗的自我催眠 / 欺软怕硬与比惨心态 / 论睁了眼看 | `systems/lu-xun/concepts/阿Q精神胜利法：屈辱如何变成顺从.md` |
 
 ## 马克思主义（`marxism`）
 
@@ -36,6 +63,7 @@
 
 | 词条 | ID | 常见问法关键词 | 路径 |
 | --- | --- | --- | --- |
+| 主要矛盾与具体问题具体分析 | `marxism/principal-contradiction` | 事太多乱成一团不知道先抓哪头 / 矛盾论 / 内因和外因谁决定命运 / 抓主要矛盾 / 教条照搬道理不管用怎么办 | `systems/marxism/concepts/主要矛盾与具体问题具体分析.md` |
 | 人与自然的关系 | `marxism/human-and-nature` | 违背规律的反噬 / 透支身体与长期代价 / 人类征服自然 / 生态危机与短期逐利 / 劳动创造了人本身 | `systems/marxism/concepts/人与自然的关系.md` |
 | 人的自由全面发展 | `marxism/free-all-round-development` | 什么是真正的自由 / 必然王国与自由王国 / 人生意义与自我实现 / 财务自由与时间自由 / 共同体与个人自由 | `systems/marxism/concepts/人的自由全面发展.md` |
 | 分工与社会协作 | `marxism/division-of-labor` | 螺丝钉困境 / 专业越分越细 / 离开平台就什么都不会 / 职能割裂 / 职场技能单一化 | `systems/marxism/concepts/分工与社会协作.md` |
@@ -48,9 +76,13 @@
 | 国家、法权与平等的局限 | `marxism/state-and-law` | 为什么规则看起来公平却让人觉得不公 / 形式平等与实质平等 / 国家到底代表谁 / 法律与利益的关系 / 哥达纲领批判 | `systems/marxism/concepts/国家、法权与平等的局限.md` |
 | 垄断、金融资本与全球化 | `marxism/monopoly-and-finance-capital` | 为什么大公司越做越大形成垄断 / 互联网平台垄断 / 金融化与脱实向虚 / 帝国主义论 / 全球产业链与地缘经济竞争 | `systems/marxism/concepts/垄断、金融资本与全球化.md` |
 | 宗教批判与精神慰藉 | `marxism/critique-of-religion` | 宗教是人民的鸦片 / 心灵鸡汤与精神麻醉 / 为什么痛苦时总想找寄托 / 逃避现实与直面现实 / 虚幻的慰藉 | `systems/marxism/concepts/宗教批判与精神慰藉.md` |
+| 实践与认识的辩证运动 | `marxism/practice-and-cognition-cycle` | 想清楚了再行动还是边做边看 / 找不到出路怎么办 / 个人认知和实践的关系 / 实践论 / 纸上谈兵与经验主义 | `systems/marxism/concepts/实践与认识的辩证运动.md` |
 | 实践观与认识论 | `marxism/praxis-and-epistemology` | 想太多做太少 / 精神内耗与空想 / 实践检验真理 / 人的本质是社会关系的总和 / 知行合一 | `systems/marxism/concepts/实践观与认识论.md` |
 | 异化劳动 | `marxism/alienated-labor` | 工作异化 / 劳动异化 / 觉得工作没意义 / 像螺丝钉一样上班 / 打工空虚感 | `systems/marxism/concepts/异化劳动.md` |
 | 意识形态与观念塑造 | `marxism/ideology` | 社会规训 / 主流价值观 / 洗脑与话术 / 为什么我觉得不成功就是我有问题 / 统治阶级的思想 | `systems/marxism/concepts/意识形态与观念塑造.md` |
+| 意识形态传唤与日常规训 | `marxism/ideological-interpellation` | 为什么没人拿枪逼我我还是主动顺从 / 意识形态国家机器 / 阿尔都塞询唤 / 社会规训怎么钻进脑子里的 / 学校家庭职场如何塑造观念 | `systems/marxism/concepts/意识形态传唤与日常规训.md` |
+| 文化领导权与市民社会阵地战 | `marxism/cultural-hegemony` | 文化霸权是什么意思 / 为什么大家会自愿接受不公平的规则 / 葛兰西领导权 / 什么是真正的文化和觉醒 / 思想与文化阵地 | `systems/marxism/concepts/文化领导权与市民社会阵地战.md` |
+| 物化意识与“第二自然”幻觉 | `marxism/reification-and-second-nature` | 为什么觉得社会规则像自然规律一样改不了 / 人被当成工具和数字量化 / 卢卡奇物化理论 / 职场合理化与去人性化 / 第二自然 | `systems/marxism/concepts/物化意识与“第二自然”幻觉.md` |
 | 物质与意识（哲学基本问题） | `marxism/matter-and-consciousness` | 唯物主义与唯心主义 / 哲学基本问题 / 客观规律与主观愿望 / 一厢情愿与认清现实 / 思维和存在的关系 | `systems/marxism/concepts/物质与意识（哲学基本问题）.md` |
 | 真理的相对性与绝对性 | `marxism/relative-and-absolute-truth` | 完美主义与绝对正确 / 相对主义与虚无主义 / 永恒真理存在吗 / 为什么过去对的道理现在不灵了 / 认知升级与边界 | `systems/marxism/concepts/真理的相对性与绝对性.md` |
 | 空想与科学 | `marxism/utopian-and-scientific` | 理想主义幻灭 / 为什么光靠道德呼吁没用 / 纸上谈兵与现实落地 / 空想社会主义 / 如何把理想变成现实 | `systems/marxism/concepts/空想与科学.md` |
@@ -60,27 +92,6 @@
 | 资本积累与产业后备军 | `marxism/capital-accumulation-and-reserve-army` | 35岁危机 / 裁员焦虑 / 为什么外面总有一堆人抢我的饭碗 / 马太效应与贫富分化 / 机器与AI替代人工 | `systems/marxism/concepts/资本积累与产业后备军.md` |
 | 量变质变与否定之否定 | `marxism/quantity-quality-and-negation` | 坚持很久看不到效果 / 积累与突破 / 为什么成长总是一波三折 / 螺旋上升 / 辩证法三大规律 | `systems/marxism/concepts/量变质变与否定之否定.md` |
 | 阶级分析与利益结构 | `marxism/class-analysis` | 屁股决定脑袋 / 立场冲突 / 利益分配矛盾 / 为什么明明是一家人或同事却谈不拢 / 阶级立场 | `systems/marxism/concepts/阶级分析与利益结构.md` |
-
-## 斯多葛学派（`stoicism`）
-
-- 体系总览：`systems/stoicism/overview.md`
-
-| 词条 | ID | 常见问法关键词 | 路径 |
-| --- | --- | --- | --- |
-| 主动简朴与免于匮乏恐惧 | `stoicism/voluntary-discomfort-and-sufficiency` | 怕失去现在的生活水平 / 消费升级停不下来怎么办 / 降级焦虑 / 怎么摆脱对物质和金钱的过度恐惧 / 知足与节制 | `systems/stoicism/concepts/主动简朴与免于匮乏恐惧.md` |
-| 共同体意识与待人宽容 | `stoicism/sympatheia-and-cosmopolitanism` | 遇到讨厌的同事和烂人怎么办 / 为什么总有人傲慢自私不讲理 / 斯多葛是不是冷血自私 / 人际冲突怎么不气坏自己 / 合作与共情 | `systems/stoicism/concepts/共同体意识与待人宽容.md` |
-| 剥离情绪滤镜 | `stoicism/objective-representation` | 祛魅 / 破除虚荣与消费执念 / 克服对权威和光环的恐惧 / 把事情还原成客观事实 / 为什么我总被包装和头衔唬住 | `systems/stoicism/concepts/剥离情绪滤镜.md` |
-| 印象与判断 | `stoicism/impressions-and-judgments` | 困扰我们的不是事情本身而是看法 / 认知重构 / 玻璃心容易受伤 / 别人一句话让我难受好几天 / 情绪是怎么产生的 | `systems/stoicism/concepts/印象与判断.md` |
-| 哲学即日常操练 | `stoicism/philosophy-as-daily-practice` | 懂了很多道理却依然过不好这一生 / 光看书不行动怎么办 / 怎么把哲学用到日常里 / 知行合一 / 每天怎么复盘反思 | `systems/stoicism/concepts/哲学即日常操练.md` |
-| 四枢德与外物的分寸 | `stoicism/four-cardinal-virtues` | 人生什么才真正重要 / 财富健康名声算不算好东西 / 利益和底线冲突怎么选 / 智慧勇敢节制正义 / 优选的无所谓之物 | `systems/stoicism/concepts/四枢德与外物的分寸.md` |
-| 控制二分法 | `stoicism/dichotomy-of-control` | 可控与不可控 / 焦虑失控怎么办 / 努力了却左右不了结果 / 替别人操心内耗 / 怎么划清心理边界 | `systems/stoicism/concepts/控制二分法.md` |
-| 提前演练逆境 | `stoicism/premeditation-of-evils` | 消极想象 / 怕出意外怎么办 / 做最坏打算反而更安心 / 为什么一遇到突发状况就崩盘 / 事前预演风险 | `systems/stoicism/concepts/提前演练逆境.md` |
-| 摆脱他人评价绑架 | `stoicism/freedom-from-external-approval` | 太在意别人怎么看我 / 讨好型人格怎么办 / 社交焦虑怕丢脸 / 追逐虚名和掌声很累 / 怎么建立内在评价标准 | `systems/stoicism/concepts/摆脱他人评价绑架.md` |
-| 无常归还与向死而生 | `stoicism/impermanence-and-mortality` | 害怕失去怎么办 / 亲人离去或关系结束走不出来 / 为鸡毛蒜皮的事反复内耗 / 死亡焦虑 / 怎么看待世事无常 | `systems/stoicism/concepts/无常归还与向死而生.md` |
-| 暂停反应与理性审查 | `stoicism/examining-impressions` | 冲动反应后悔怎么办 / 受到挑衅瞬间上头 / 怎么给情绪按暂停键 / 理性审视第一念头 / 不要被第一印象牵着走 | `systems/stoicism/concepts/暂停反应与理性审查.md` |
-| 焦虑想象之苦与克制愤怒 | `stoicism/anger-and-anxiety` | 总是胡思乱想提前焦虑 / 忍不住发火事后后悔 / 情绪失控易怒怎么办 / 担心还没发生的事 / 愤怒为什么伤己更深 | `systems/stoicism/concepts/焦虑想象之苦与克制愤怒.md` |
-| 生命之短暂与专注当下 | `stoicism/shortness-of-life-and-present` | 总觉得时间不够用 / 拖延症一直推迟真正想做的事 / 活在未来等退休等以后 / 怎么珍惜时间 / 为什么每天很忙却像白活了 | `systems/stoicism/concepts/生命之短暂与专注当下.md` |
-| 顺应现实与借阻成路 | `stoicism/living-according-to-nature` | 事情不按计划来怎么办 / 接纳既成事实 / 遇到阻力卡壳了 / 热爱命运 / 顺应自然 | `systems/stoicism/concepts/顺应现实与借阻成路.md` |
 
 ## 古希腊德性伦理（`virtue-ethics`）
 

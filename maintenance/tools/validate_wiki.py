@@ -36,9 +36,10 @@ class ValidationResult:
 
 
 def _normalize_for_match(text: str) -> str:
-    """Normalize HTML entities, footnote markers, and whitespace for strict verbatim substring matching."""
+    """Normalize HTML entities, footnote markers, zero-width spaces, and whitespace for strict verbatim matching."""
     cleaned = html_lib.unescape(text)
     cleaned = re.sub(r"〔\d+〕|\[\d+\]", "", cleaned)
+    cleaned = re.sub(r"[\u200b\u200c\u200d\ufeff]", "", cleaned)
     cleaned = re.sub(r"\s+", "", cleaned)
     return cleaned
 

@@ -65,7 +65,7 @@ def test_valid_wiki_passes_live_web_quote_check(tmp_path: pathlib.Path) -> None:
         repo,
         check_urls=True,
         check_index=True,
-        url_fetcher=lambda _url: (True, "网页正文：劳动创造了人本身。〔1〕后面还有内容。"),
+        url_fetcher=lambda _url: (True, "网页正文：劳动创造了&#8203;人本身。〔1〕后面还有内容。"),
     )
     assert res.errors == []
     assert res.systems_checked == 1
